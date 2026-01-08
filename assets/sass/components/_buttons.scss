@@ -1,0 +1,25 @@
+.btn-primary {
+    background: linear-gradient(135deg, #1152a7, #d3823f);
+    border: none;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+
+// efecto borde
+.btn-primary::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    opacity: 0;
+    transition: 0.25s ease;
+}
+
+.btn-primary:hover::after {
+    opacity: 1;
+}
+
+

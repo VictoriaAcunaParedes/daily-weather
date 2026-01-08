@@ -1,0 +1,44 @@
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+.card-weather {
+    min-height: 240px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    position: relative;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.card-weather .card-body {
+    background: transparent;
+    position: relative;
+    z-index: 1;
+}
+
+
+// opciones climas
+.weather-soleado {
+    background-image: url(../img/soleado.jpg);
+}
+
+.weather-nublado {
+    background-image: url(../img/nublado.jpg);
+}
+
+.weather-lluvia {
+    background-image: url(../img/lluvia.jpg);
+}
+
+.weather-tormenta {
+    background-image: url(../img/tormenta.jpg);
+}
+
+

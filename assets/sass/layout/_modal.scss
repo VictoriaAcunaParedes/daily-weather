@@ -1,0 +1,19 @@
+.modal-content {
+    border-radius: 1rem;
+    border: none;
+    overflow: hidden;
+    background: linear-gradient(135deg, #1152a7, #d3823f);
+    color: white;
+    box-shadow: 0 20px 40px rgba(0,0,0,1);
+}
+
+.modal-header {
+    border-bottom: none;
+}
+
+.modal-title {
+    font-weight: 800;
+    color: $color-text-modal;
+    letter-spacing: .5px;
+}
+
